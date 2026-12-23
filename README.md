@@ -62,3 +62,9 @@ pnpm run format   # Formateo automático de código
 
 - **Gestor de paquetes:** Solo se permite `pnpm`. No utilizar `npm` ni `yarn` para evitar conflictos en `pnpm-lock.yaml`.
 - **Estandarización:** Todo nuevo módulo debe cumplir con las reglas de linting (`pnpm run lint`) y pasar el chequeo de tipos estáticos (`pnpm run check`).
+
+---
+
+## 📄 Licencia
+
+Este proyecto se distribuye bajo la licencia [MIT](LICENSE).
