@@ -21,8 +21,8 @@ El proyecto implementa una arquitectura moderna de aplicación web basada en **S
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/Jrgil20/202415-17041.git
-cd 202415-17041
+git clone https://github.com/Jrgil20/ucab-pow-sveltekit.git
+cd ucab-pow-sveltekit
 
 # 2. Instalar dependencias con pnpm
 pnpm install
